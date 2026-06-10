@@ -1,0 +1,11 @@
+{
+  "name": "ai-sql-generator",
+  "version": "1.0.0",
+  "description": "AI-powered SQL Query Generator using Groq LLaMA 3 and PostgreSQL",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "setup": "cp backend/.env.example backend/.env && echo 'Created backend/.env — please fill in your credentials'"
+  }
+}
